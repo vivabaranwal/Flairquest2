@@ -1,0 +1,27 @@
+# Streamlit settings for the deployed app. Any value here can be overridden
+# with an env var, e.g. STREAMLIT_CLIENT_SHOW_ERROR_DETAILS=full for local
+# debugging.
+
+[server]
+headless = true
+# Refuse cross-origin requests and require the XSRF token (Streamlit defaults,
+# set explicitly so they are not turned off by accident).
+enableCORS = true
+enableXsrfProtection = true
+# The app takes no uploads; cap the size of any websocket message (MB).
+maxUploadSize = 1
+maxMessageSize = 10
+runOnSave = false
+
+[client]
+# Viewers see a generic error message, never a traceback or file path.
+showErrorDetails = "none"
+showErrorLinks = false
+# Hide developer options (rerun, clear cache) from viewers.
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+level = "info"
