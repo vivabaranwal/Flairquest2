@@ -1,0 +1,16 @@
+# Runtime dependencies for Streamlit Community Cloud (Python 3.12 or 3.13).
+#
+# CPU-only PyTorch: this find-links page lists only torch's own wheels, so
+# every other package still comes from PyPI. The "+cpu" pin avoids the
+# CUDA build from PyPI, which pulls in several GB of NVIDIA libraries.
+--find-links https://download.pytorch.org/whl/cpu/torch/
+torch==2.16.0+cpu
+
+transformers==5.27.1
+streamlit==1.69.0
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+plotly==7.3.0
+scipy==1.18.1
+rapidfuzz==4.0.1
